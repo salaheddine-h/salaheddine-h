@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:123B6D,100:0E7C7B&height=190&section=header&text=Salaheddine%20Hali&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Backend%20%C2%B7%20Systems%20%C2%B7%20Networks&descSize=17&descAlignY=58" width="100%" alt="Salaheddine Hali" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=36&lines=D%C3%A9veloppeur+Backend+Junior;Technicien+Support+IT+%26+R%C3%A9seaux;NestJS+%C2%B7+TypeScript+%C2%B7+PostgreSQL+%C2%B7+Docker;1337+Coding+School+%2842+Network%29" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=36&lines=Backend+Developer;Systems+%26+Networks;NestJS+%C2%B7+TypeScript+%C2%B7+PostgreSQL;Docker+%C2%B7+Linux+%C2%B7+Nginx" alt="Typing animation" />
 
-Salé · Rabat · Casablanca, Maroc — Common Core terminé
+Salé, Maroc
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-salaheddine.is--a.dev-2563EB?style=flat-square)](https://salaheddine.is-a.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-salaheddine--hali-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salaheddine-hali)
@@ -16,11 +16,8 @@ Salé · Rabat · Casablanca, Maroc — Common Core terminé
 
 ## 📌 À propos
 
-Je construis des **APIs et services backend** avec NestJS, TypeScript et PostgreSQL, et je travaille aussi au plus près du système : **Linux, Docker, Nginx, sockets TCP/IP, C/C++**.
-
-Formation intensive par projets à **1337 Coding School (42 Network)** — Common Core terminé, projet final **Gather** livré en équipe. Avant 1337, trois ans (2021–2024) dans la vente indépendante de téléphones et PC : diagnostic matériel/logiciel, conseil et relation client.
-
-**Recherche :** poste junior en développement backend, support IT ou systèmes & réseaux — Salé, Rabat ou Casablanca.
+Je construis des services backend et des outils système — APIs, temps réel, infrastructure Docker/Linux.
+1337 Coding School (42 Network), Common Core terminé. Salé, Maroc.
 
 ---
 
@@ -55,10 +52,6 @@ Formation intensive par projets à **1337 Coding School (42 Network)** — Commo
 [![My Skills](https://skillicons.dev/icons?i=docker,nginx,linux,git,github,githubactions,vscode,postman&perline=8)](https://skillicons.dev)
 
 </div>
-
-- **APIs :** REST, tRPC, WebSockets, Swagger/OpenAPI, authentification
-- **Système & réseau :** TCP/IP, sockets, processus, concurrence, signaux, troubleshooting
-- **Support IT :** diagnostic matériel/logiciel, relation client
 
 ---
 
