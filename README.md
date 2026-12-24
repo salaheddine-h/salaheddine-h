@@ -14,27 +14,6 @@ Salé, Maroc
 
 ---
 
-## 📌 À propos
-
-Je construis des services backend et des outils système — APIs, temps réel, infrastructure Docker/Linux.
-1337 Coding School (42 Network), Common Core terminé. Salé, Maroc.
-
----
-
-## 💼 Projets
-
-| Projet | Description | Stack |
-|---|---|---|
-| **Gather (ft_transcendence)** ✅ | Plateforme sociale temps réel (équipe de 5) — mon rôle : Tech Lead Backend/DevOps | Next.js 16 · NestJS 11 · tRPC · PostgreSQL 16 · Drizzle · Docker · Nginx |
-| [ft_irc](https://github.com/salaheddine-h/ft_irc) | Serveur IRC multi-clients, I/O non bloquant, channels et messagerie temps réel | C++, TCP sockets, `poll()` |
-| [HTTPRequest](https://github.com/salaheddine-h/HTTPRequest) | Serveur/moteur HTTP/1.1 non bloquant, routing GET/POST/DELETE | C++98, `poll()` |
-| [Inception](https://github.com/salaheddine-h/Inception) | Infrastructure conteneurisée : NGINX (TLS), WordPress, MariaDB | Docker, Docker Compose, Nginx |
-| [minishelll](https://github.com/salaheddine-h/minishelll) | Shell Unix : parsing, pipes, redirections, builtins, signaux | C, POSIX |
-
-**Projet privé, démontrable sur demande :** GeoScanAI — plateforme d'intelligence foncière (NestJS, PostgreSQL/PostGIS, Docker).
-
----
-
 ## 🛠️ Stack technique
 
 <div align="center">
@@ -73,14 +52,6 @@ Je construis des services backend et des outils système — APIs, temps réel, 
 
 </div>
 
-<div align="center">
-
- 
-
- 
-
-</div>
-
 ---
 
 ## 🌱 GitHub Activity
@@ -88,19 +59,6 @@ Je construis des services backend et des outils système — APIs, temps réel, 
 <div align="center">
 
 ![](./profile-3d-contrib/profile-night-rainbow.svg)
-
-</div>
-
----
-
-## 🎓 Certifications & langues
-
-- **HackerRank** — SQL (Basic) · Node (Basic), octobre 2026
-- **Arabe** natif · **Français** intermédiaire · **Anglais** intermédiaire
-
-<div align="center">
-
-[Portfolio](https://salaheddine.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/salaheddine-hali) · [salaheddinehali@outlook.com](mailto:salaheddinehali@outlook.com)
 
 </div>
 
