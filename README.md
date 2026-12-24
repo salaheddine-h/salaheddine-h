@@ -6,7 +6,7 @@
 
 Salé · Rabat · Casablanca, Maroc — Common Core terminé
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-salaheddine.is--a.dev-111111?style=flat-square)](https://salaheddine.is-a.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-salaheddine.is--a.dev-2563EB?style=flat-square)](https://salaheddine.is-a.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-salaheddine--hali-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salaheddine-hali)
 [![Email](https://img.shields.io/badge/Email-salaheddinehali%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:salaheddinehali@outlook.com)
 
@@ -14,7 +14,7 @@ Salé · Rabat · Casablanca, Maroc — Common Core terminé
 
 ---
 
-## À propos
+## 📌 À propos
 
 Je construis des **APIs et services backend** avec NestJS, TypeScript et PostgreSQL, et je travaille aussi au plus près du système : **Linux, Docker, Nginx, sockets TCP/IP, C/C++**.
 
@@ -24,26 +24,11 @@ Formation intensive par projets à **1337 Coding School (42 Network)** — Commo
 
 ---
 
-## Projet phare — Gather (ft_transcendence) ✅ terminé
-
-Plateforme sociale **temps réel** réalisée en équipe de 5 : posts photo/texte, follows, likes/commentaires, chat live avec typing indicators et unread badges, recherche avancée, **EN / FR / AR avec RTL complet**, dark/light, responsive desktop et mobile. **18 points de modules livrés pour 14 requis.**
-
-**Mon rôle — Tech Lead Backend / DevOps :**
-
-- Architecture **monorepo** (Turborepo + pnpm) et revue de chaque pull request
-- Schéma **PostgreSQL 16 / Drizzle ORM** — 18 tables, migrations versionnées
-- **API publique REST `/api/v1`** : clés hashées et scopées, rate limiting, Swagger/OpenAPI
-- **Docker Compose + Nginx** : TLS 1.2/1.3, HTTPS/WSS, reverse proxy
-- **CI/CD GitHub Actions** : typechecks, builds, migrations, smoke tests
-
-`Next.js 16` · `NestJS 11` · `tRPC` · `PostgreSQL 16` · `Drizzle ORM` · `Docker` · `Nginx`
-
----
-
-## Projets
+## 💼 Projets
 
 | Projet | Description | Stack |
 |---|---|---|
+| **Gather (ft_transcendence)** ✅ | Plateforme sociale temps réel (équipe de 5) — mon rôle : Tech Lead Backend/DevOps | Next.js 16 · NestJS 11 · tRPC · PostgreSQL 16 · Drizzle · Docker · Nginx |
 | [ft_irc](https://github.com/salaheddine-h/ft_irc) | Serveur IRC multi-clients, I/O non bloquant, channels et messagerie temps réel | C++, TCP sockets, `poll()` |
 | [HTTPRequest](https://github.com/salaheddine-h/HTTPRequest) | Serveur/moteur HTTP/1.1 non bloquant, routing GET/POST/DELETE | C++98, `poll()` |
 | [Inception](https://github.com/salaheddine-h/Inception) | Infrastructure conteneurisée : NGINX (TLS), WordPress, MariaDB | Docker, Docker Compose, Nginx |
@@ -53,7 +38,7 @@ Plateforme sociale **temps réel** réalisée en équipe de 5 : posts photo/text
 
 ---
 
-## Stack technique
+## 🛠️ Stack technique
 
 <div align="center">
 
@@ -77,7 +62,7 @@ Plateforme sociale **temps réel** réalisée en équipe de 5 : posts photo/text
 
 ---
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -95,6 +80,14 @@ Plateforme sociale **temps réel** réalisée en équipe de 5 : posts photo/text
 
 </div>
 
+<div align="center">
+
+ 
+
+ 
+
+</div>
+
 ---
 
 ## 🌱 GitHub Activity
@@ -107,7 +100,7 @@ Plateforme sociale **temps réel** réalisée en équipe de 5 : posts photo/text
 
 ---
 
-## Certifications & langues
+## 🎓 Certifications & langues
 
 - **HackerRank** — SQL (Basic) · Node (Basic), octobre 2026
 - **Arabe** natif · **Français** intermédiaire · **Anglais** intermédiaire
