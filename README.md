@@ -1,14 +1,14 @@
 <div align="center">
 
-# Salaheddine Hali
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:123B6D,100:0E7C7B&height=190&section=header&text=Salaheddine%20Hali&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Backend%20%C2%B7%20Systems%20%C2%B7%20Networks&descSize=17&descAlignY=58" width="100%" alt="Salaheddine Hali" />
 
-### Développeur Backend Junior · Technicien Support IT & Réseaux
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=36&lines=D%C3%A9veloppeur+Backend+Junior;Technicien+Support+IT+%26+R%C3%A9seaux;NestJS+%C2%B7+TypeScript+%C2%B7+PostgreSQL+%C2%B7+Docker;1337+Coding+School+%2842+Network%29" alt="Typing animation" />
 
-Salé · Rabat · Casablanca, Maroc — 1337 Coding School (42 Network), Common Core terminé
+Salé · Rabat · Casablanca, Maroc — Common Core terminé
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-salaheddine.is--a.dev-111111?style=for-the-badge)](https://salaheddine.is-a.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-salaheddine--hali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salaheddine-hali)
-[![Email](https://img.shields.io/badge/Email-salaheddinehali%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:salaheddinehali@outlook.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-salaheddine.is--a.dev-111111?style=flat-square)](https://salaheddine.is-a.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-salaheddine--hali-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salaheddine-hali)
+[![Email](https://img.shields.io/badge/Email-salaheddinehali%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:salaheddinehali@outlook.com)
 
 </div>
 
@@ -55,28 +55,21 @@ Plateforme sociale **temps réel** réalisée en équipe de 5 : posts photo/text
 
 ## Stack technique
 
-**Backend**
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+<div align="center">
 
-**Données**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+### Langages & frameworks que je maîtrise
 
-**Système & infrastructure**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,ts,js,py,bash,nestjs,nodejs,express,postgres,redis&perline=11)](https://skillicons.dev)
 
-**Langages**
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+### J'ai aussi travaillé avec
+
+[![My Skills](https://skillicons.dev/icons?i=nextjs,react,html,css,prisma,fastapi,wordpress&perline=7)](https://skillicons.dev)
+
+### Environnements & outils
+
+[![My Skills](https://skillicons.dev/icons?i=docker,nginx,linux,git,github,githubactions,vscode,postman&perline=8)](https://skillicons.dev)
+
+</div>
 
 - **APIs :** REST, tRPC, WebSockets, Swagger/OpenAPI, authentification
 - **Système & réseau :** TCP/IP, sockets, processus, concurrence, signaux, troubleshooting
@@ -93,6 +86,25 @@ Plateforme sociale **temps réel** réalisée en équipe de 5 : posts photo/text
 
 </div>
 
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=salaheddine-h&theme=tokyonight&hide_border=true&background=0B1026" alt="GitHub Streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=salaheddine-h&theme=github_dark&timeZone=Africa/Casablanca" alt="Commits by hour" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=salaheddine-h&theme=github_dark" alt="Top languages by commit" />
+
+</div>
+
+---
+
+## 🌱 GitHub Activity
+
+<div align="center">
+
+![](./profile-3d-contrib/profile-night-rainbow.svg)
+
+</div>
+
 ---
 
 ## Certifications & langues
@@ -103,5 +115,15 @@ Plateforme sociale **temps réel** réalisée en équipe de 5 : posts photo/text
 <div align="center">
 
 [Portfolio](https://salaheddine.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/salaheddine-hali) · [salaheddinehali@outlook.com](mailto:salaheddinehali@outlook.com)
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salaheddine-h/salaheddine-h/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salaheddine-h/salaheddine-h/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/salaheddine-h/salaheddine-h/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
