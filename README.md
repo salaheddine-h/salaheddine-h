@@ -12,6 +12,12 @@ Salé, Maroc
 
 </div>
 
+<div align="center">
+
+**I build backend systems that stay up — APIs, real-time, infrastructure.**
+
+</div>
+
 ## Systems profile
 
 ```text
@@ -40,20 +46,6 @@ LOCATION  Salé, Maroc
 - [HTTPRequest](https://github.com/salaheddine-h/HTTPRequest) — HTTP/1.1 server engine
 - [Inception](https://github.com/salaheddine-h/Inception) — Docker infrastructure, TLS
 - [minishelll](https://github.com/salaheddine-h/minishelll) — Unix shell
-
-## Contribution activity
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub Activity" width="100%" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salaheddine-h/salaheddine-h/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salaheddine-h/salaheddine-h/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/salaheddine-h/salaheddine-h/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
-</div>
 
 ## Open a channel
 
