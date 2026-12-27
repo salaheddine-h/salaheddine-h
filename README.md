@@ -34,26 +34,6 @@ Salé, Maroc
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=salaheddine-h&show_icons=true&theme=tokyonight&bg_color=0B1026&title_color=58A6FF&text_color=FFFFFF&icon_color=58A6FF&border_color=30363D&custom_title=My%20GitHub%20Statistics" alt="My GitHub Statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salaheddine-h&layout=compact&langs_count=8&theme=tokyonight&bg_color=0B1026&title_color=58A6FF&text_color=FFFFFF&border_color=30363D&custom_title=My%20Programming%20Languages&exclude_repo=local-data-scraping-server,ecma262,continue,napi-rs,juice-shop,subfinder,freellmapi,register,fnky,DoxTracker1,FireFly2,DLL-Injection-KYC-BlindSpots,web-serv-Tester,NetPracticev1,minishill" alt="My Programming Languages" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=salaheddine-h&theme=tokyonight&hide_border=true&background=0B1026" alt="GitHub Streak" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=salaheddine-h&theme=github_dark&timeZone=Africa/Casablanca" alt="Commits by hour" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=salaheddine-h&theme=github_dark" alt="Top languages by commit" />
-
-</div>
-
----
-
 ## 🌱 GitHub Activity
 
 <div align="center">
