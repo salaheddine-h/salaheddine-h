@@ -4,8 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=720&height=36&lines=Backend+Engineer;APIs+%26+Infrastructure;Systems+%26+Networks;Docker+%C2%B7+Linux+%C2%B7+Nginx" alt="Typing animation" />
 
-Salé, Maroc
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-salaheddine.is--a.dev-EA580C?style=flat-square)](https://salaheddine.is-a.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-salaheddine--hali-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salaheddine-hali)
 [![Email](https://img.shields.io/badge/Email-salaheddinehali%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:salaheddinehali@outlook.com)
