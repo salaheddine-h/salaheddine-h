@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Salaheddine Hali" />
+<img src="./assets/banner.svg" width="100%" alt="Salaheddine" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=720&height=36&lines=Backend+Engineer;APIs+%26+Infrastructure;Systems+%26+Networks;Docker+%C2%B7+Linux+%C2%B7+Nginx" alt="Typing animation" />
 
